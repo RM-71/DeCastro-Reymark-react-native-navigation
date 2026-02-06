@@ -137,7 +137,7 @@ export default function HomeScreen({ navigation }: Props) {
             <View style={styles.productsHeader}>
               <Text style={[styles.sectionTitle, { color: colors.text }]}>Products</Text>
               <Text style={[styles.sectionSub, { color: colors.textSecondary }]}>
-                Clothing essentials with a clean, Apple-like interface.
+                Clothing essentials products.
               </Text>
             </View>
           </View>
